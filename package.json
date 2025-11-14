@@ -13,7 +13,7 @@
     "airtable": "^0.11.3",
     "cheerio": "^1.0.0-rc.10",
     "dotenv": "^16.0.0",
-    "puppeteer": "^13.5.2",
+    "puppeteer": "^24.30.0",
     "request": "^2.88.2"
   }
 }
